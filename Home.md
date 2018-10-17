@@ -1,3 +1,3 @@
 Welcome to the UnityInputSystem wiki!
 
-See the Getting Started guide
+Use the sidebar to figure out how to use the system.  It's pretty neat.
